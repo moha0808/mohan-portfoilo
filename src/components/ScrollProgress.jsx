@@ -1,7 +1,7 @@
 import { motion, useScroll, useSpring } from 'framer-motion';
 
 /**
- * Subtle nocturnal scroll progress bar along top edge.
+ * Top scroll progress bar showing reading progress across the single-page portfolio.
  */
 export default function ScrollProgress() {
   const { scrollYProgress } = useScroll();
@@ -14,7 +14,7 @@ export default function ScrollProgress() {
   return (
     <motion.div
       aria-hidden="true"
-      className="fixed top-0 left-0 right-0 h-[2px] bg-sky-400 origin-left z-[70]"
+      className="fixed top-0 left-0 right-0 h-[3px] bg-[#FF5A36] origin-left z-[70]"
       style={{ scaleX }}
     />
   );

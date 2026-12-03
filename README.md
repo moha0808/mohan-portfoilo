@@ -1,16 +1,18 @@
-# React + Vite
+# Vante — Craft in Motion
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Exact recreation of the **Video Ribbon — Vante Scroll Portfolio Hero** using Three.js, GLSL shaders, centripetal `CatmullRomCurve3` ribbon geometry rewriting, `THREE.VideoTexture` live cards, scroll-driven opposite headline translation, and 3×2 / 2×3 grid landing transitions.
 
-Currently, two official plugins are available:
+## Files
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- [`index.html`](index.html) — `Vante — Craft in Motion` title, Google Fonts (`IBM Plex Mono`, `Inter Tight`).
+- [`src/index.css`](src/index.css) — exact verbatim Vante stylesheet (`#0a0a0b`, `#f4f1ea`, `#8d8b86`, `#track` 900vh, sticky `.stage`).
+- [`src/App.jsx`](src/App.jsx) — exact verbatim Vante markup and Three.js scroll-driven video ribbon & 3×2 grid engine.
 
-## React Compiler
+## Commands
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the Oxlint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+```bash
+npm install
+npm run dev
+npm run lint
+npm run build
+```
